@@ -1,16 +1,22 @@
 ## Hi there 👋
 
 <!--
-**felix905/felix905** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Felix Mijares
 
-Here are some ideas to get you started:
+UI/UX Designer & Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+17+ años de experiencia en UX, UI y desarrollo frontend.
+
+## Stack
+
+HTML  
+CSS  
+Tailwind  
+JavaScript
+
+## Proyectos
+
+- Plataforma de casino
+- Visium Digital
+- Landing de seguros
 -->
